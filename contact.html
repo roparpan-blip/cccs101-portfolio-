@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Accessible demonstration contact form and external profile links for a CS 1B e-portfolio.">
+  <title>Contact | CS 1B E-Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-title" href="index.html">CS 1B <span>E-Portfolio</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="domains.html">Domains</a></li>
+          <li><a href="reflections.html">Reflections</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul></nav>
+  </div></header>
+  <main id="main-content">
+<h1>Contact</h1><p class="lede">Use the form layout below as a demonstration, or reach out through the public links you choose to publish.</p>
+<section class="contact-layout" aria-labelledby="form-title"><div class="card"><p class="eyebrow">GET IN TOUCH</p><h2 id="form-title">Send a message</h2><p>This static demonstration form checks required fields in the browser. It has no server-side handler, so it does not send or store messages.</p>
+<form class="contact-form" action="#" method="post">
+<div class="form-field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input type="text" id="full-name" name="full-name" autocomplete="name" required></div>
+<div class="form-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+<div class="form-field"><label for="message">Message <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="6" required></textarea></div>
+<button class="button" type="submit">Submit form</button></form></div>
+<aside class="contact-aside"><p class="eyebrow">PUBLIC PROFILES</p><h2>Other ways to connect</h2><p>Replace the sample links with contact details you are comfortable making public. Do not publish private information such as a home address, personal phone number, passwords, or student ID.</p><ul class="contact-links"><li><strong>Email</strong><a href="mailto:roparpan@my.cspc.edu.ph">roparpan@my.cspc.edu.ph</a></li><li><strong>GitHub</strong><a href="https://github.com/roparpan-blip" target="_blank" rel="noopener noreferrer">github.com/roparpan-blip</a></li></ul></aside></section>
+  </main>
+  <footer class="site-footer"><p>CS 1B · Introduction to Computing · HTML5 &amp; CSS3</p></footer>
+</body>
+</html>
